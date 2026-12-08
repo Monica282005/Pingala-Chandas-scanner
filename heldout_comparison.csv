@@ -1,0 +1,100 @@
+﻿id,source,true,ours,ours_correct,cj_all_lines,cj_lines_ok,cj_names_per_line
+H1,Gita 4.1,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H2,Gita 4.2,Anushtubh,Anushtubh,True,False,1/2,"अनुष्टुभ्,अनुष्टुभ् / none"
+H3,Gita 4.3,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H4,Gita 4.4,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H5,Gita 4.5,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H6,Gita 4.6,Anushtubh,Anushtubh,True,False,1/2,"none / अनुष्टुभ्,अनुष्टुभ्"
+H7,Gita 4.9,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H8,Gita 4.10,Anushtubh,Anushtubh,True,False,1/2,"अनुष्टुभ्,अनुष्टुभ् / none"
+H9,Gita 4.11,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H10,Gita 4.12,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H11,Gita 4.13,Anushtubh,Anushtubh,True,False,1/2,"अनुष्टुभ्,अनुष्टुभ् / none"
+H12,Gita 4.14,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H13,Gita 4.15,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H14,Gita 4.16,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H15,Gita 4.17,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H16,Gita 4.18,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H17,Gita 4.19,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H18,Gita 4.20,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H19,Gita 4.21,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H20,Gita 4.22,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H21,Gita 4.23,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H22,Gita 4.24,Anushtubh,Anushtubh,True,False,1/2,"none / अनुष्टुभ्,अनुष्टुभ्"
+H23,Gita 4.25,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H24,Gita 4.26,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H25,Gita 4.27,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H26,Gita 4.28,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H27,Gita 4.29,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H28,Gita 4.30,Anushtubh,Anushtubh,True,False,1/2,"अनुष्टुभ्,अनुष्टुभ् / none"
+H29,Gita 4.31,Anushtubh,Anushtubh,True,False,1/2,"none / अनुष्टुभ्,अनुष्टुभ्"
+H30,Gita 4.32,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H31,Gita 4.33,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H32,Gita 4.34,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H33,Gita 4.35,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H34,Gita 4.36,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H35,Gita 4.37,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H36,Gita 4.38,Anushtubh,Anushtubh,True,False,1/2,"none / अनुष्टुभ्,अनुष्टुभ्"
+H37,Gita 4.39,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H38,Gita 4.40,Anushtubh,Anushtubh,True,False,1/2,"अनुष्टुभ्,अनुष्टुभ् / none"
+H39,Gita 4.41,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H40,Gita 4.42,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H41,Gita 5.1,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H42,Gita 5.2,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H43,Gita 5.3,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H44,Gita 5.4,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H45,Gita 5.5,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H46,Gita 5.6,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H47,Gita 5.7,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H48,Gita 5.8,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H49,Gita 5.9,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H50,Gita 5.10,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H51,Gita 5.11,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H52,Gita 5.12,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H53,Gita 5.13,Anushtubh,Anushtubh,True,False,1/2,"none / अनुष्टुभ्,अनुष्टुभ्"
+H54,Gita 5.14,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H55,Gita 5.15,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H56,Gita 5.16,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H57,Gita 5.17,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H58,Gita 5.18,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H59,Gita 5.19,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H60,Gita 5.20,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H61,Gita 5.21,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H62,Gita 5.22,Anushtubh,Anushtubh,True,False,1/2,"अनुष्टुभ्,अनुष्टुभ् / none"
+H63,Gita 5.23,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H64,Gita 5.24,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H65,Gita 5.25,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H66,Gita 5.26,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H67,Gita 5.27,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H68,Gita 5.28,Anushtubh,Anushtubh,True,True,2/2,"अनुष्टुभ्,अनुष्टुभ् / अनुष्टुभ्,अनुष्टुभ्"
+H69,Gita 5.29,Anushtubh,Anushtubh,True,False,1/2,"none / अनुष्टुभ्,अनुष्टुभ्"
+H70,Meghaduta 1.31,Mandakranta,No match,False,False,2/4,मन्दाक्रान्ता / none / मन्दाक्रान्ता / none
+H71,Meghaduta 1.32,Mandakranta,No match,False,False,2/4,मन्दाक्रान्ता / मन्दाक्रान्ता / none / none
+H72,Meghaduta 1.33,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H73,Meghaduta 1.34,Mandakranta,Mandakranta,True,False,2/4,मन्दाक्रान्ता / none / none / मन्दाक्रान्ता
+H74,Meghaduta 1.35,Mandakranta,No match,False,False,1/4,मन्दाक्रान्ता / none / none / चित्रलेखा
+H75,Meghaduta 1.36,Mandakranta,No match,False,False,2/4,none / none / मन्दाक्रान्ता / मन्दाक्रान्ता
+H76,Meghaduta 1.37,Mandakranta,No match,False,False,1/4,none / none / मन्दाक्रान्ता / none
+H77,Meghaduta 1.38,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H78,Meghaduta 1.39,Mandakranta,No match,False,False,2/4,none / मन्दाक्रान्ता / none / मन्दाक्रान्ता
+H79,Meghaduta 1.40,Mandakranta,No match,False,False,3/4,none / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H80,Meghaduta 1.41,Mandakranta,No match,False,False,3/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / none
+H81,Meghaduta 1.42,Mandakranta,Mandakranta,True,False,3/4,मन्दाक्रान्ता / none / मन्दाक्रान्ता / मन्दाक्रान्ता
+H82,Meghaduta 1.43,Mandakranta,No match,False,False,3/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / none
+H83,Meghaduta 1.44,Mandakranta,No match,False,False,2/4,none / मन्दाक्रान्ता / none / मन्दाक्रान्ता
+H84,Meghaduta 1.45,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H85,Meghaduta 1.46,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H86,Meghaduta 1.47,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H87,Meghaduta 1.48,Mandakranta,Mandakranta,True,False,3/4,none / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H88,Meghaduta 1.49,Mandakranta,Mandakranta,True,False,0/4,none / none / none / none
+H89,Meghaduta 1.50,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H90,Meghaduta 1.51,Mandakranta,Mandakranta,True,False,2/4,none / मन्दाक्रान्ता / मन्दाक्रान्ता / none
+H91,Meghaduta 1.52,Mandakranta,Mandakranta,True,False,2/4,मन्दाक्रान्ता / मन्दाक्रान्ता / none / none
+H92,Meghaduta 1.53,Mandakranta,Mandakranta,True,False,3/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / none
+H93,Meghaduta 1.54,Mandakranta,No match,False,False,3/4,मन्दाक्रान्ता / none / मन्दाक्रान्ता / मन्दाक्रान्ता
+H94,Meghaduta 1.55,Mandakranta,No match,False,False,2/4,मन्दाक्रान्ता / none / none / मन्दाक्रान्ता
+H95,Meghaduta 1.56,Mandakranta,Mandakranta,True,False,3/4,मन्दाक्रान्ता / मन्दाक्रान्ता / none / मन्दाक्रान्ता
+H96,Meghaduta 1.57,Mandakranta,Mandakranta,True,True,4/4,मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H97,Meghaduta 1.58,Mandakranta,Mandakranta,True,False,2/4,none / मन्दाक्रान्ता / none / मन्दाक्रान्ता
+H98,Meghaduta 1.59,Mandakranta,Mandakranta,True,False,3/4,none / मन्दाक्रान्ता / मन्दाक्रान्ता / मन्दाक्रान्ता
+H99,Meghaduta 1.60,Mandakranta,No match,False,False,2/4,none / मन्दाक्रान्ता / none / मन्दाक्रान्ता
