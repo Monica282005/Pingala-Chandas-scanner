@@ -12,15 +12,26 @@ import sys
 from collections import Counter, defaultdict
 
 from scansion import scan
-from meters import METERS, template_for, matches, edit_distance, split_padas
+from meters import METERS, template_for, matches, edit_distance, split_padas, template_length
 
 CSV_FILE = sys.argv[1] if len(sys.argv) > 1 else "verses.csv"
 
 
+def pada_patterns(verse):
+    """Scan each line of the verse. A verse of 2 lines with 16 syllables each is two half-verses (Anushtubh style):
+    it is scanned as a whole (so conjuncts across the pada break count) and then cut 8 + 8."""
+    lines = split_padas(verse)
+    out = []
+    for line in lines:
+        p = scan(line)
+        out += [p[:8], p[8:]] if (len(lines) == 2 and len(p) == 16) else [p]
+    return out
+
+
 def classify(verse):
     """Same logic as meters.identify(), but silent. Returns (meters_found, patterns, closest)."""
-    padas = split_padas(verse)
-    patterns = [scan(p) for p in padas]
+    patterns = pada_patterns(verse)
+    padas = patterns
     per_pada = [[n for n in METERS if matches(pat, template_for(n, i))]
                 for i, pat in enumerate(patterns)]
 
@@ -46,7 +57,7 @@ def reason(true, patterns, found, closest):
     """Short human-readable explanation of a failure (check each one by hand for the paper)."""
     lengths = [len(p) for p in patterns]
     if not found:
-        want = len(template_for(true, 0)) if true in METERS else None
+        want = template_length(true) if true in METERS else None
         if want is not None and any(l != want for l in lengths):
             return f"pada syllable counts {lengths}, {true} needs {want}: likely a copy error or a scansion error"
         return f"no template matched; closest {closest[0][1]} ({closest[0][0]} edits)"

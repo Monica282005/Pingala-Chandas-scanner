@@ -12,8 +12,13 @@ except NameError:
 
 # X = either laghu or guru.  Strings are the pattern of ONE pada (same for all four padas).
 # A list means odd and even padas differ (pada 1,3 use the first, pada 2,4 the second).
+# A tuple means several alternative templates (any one may match).
 METERS = {
-    "Anushtubh":        ["XXXXLGXX", "XXXXLGLX"],
+    # Anushtubh: syllables 5-7 decide. Odd padas: pathya ya (LGG), viparita-pathya ja (LGL), and the vipula
+    # forms na (LLL), bha (GLL), ra (GLG), ma (GGG). Even padas: ja (LGL) only. 8th syllable is free.
+    # (Vrttaratnakara 2.21-2.30; see also Chandojnanam.)
+    "Anushtubh":        [("XXXXLGGX", "XXXXLGLX", "XXXXLLLX", "XXXXGLLX", "XXXXGLGX", "XXXXGGGX"),
+                         ("XXXXLGLX",)],
     "Indravajra":       "GGLGGLLGLGG",
     "Upendravajra":     "LGLGGLLGLGG",
     "Shalini":          "GGGGGLGGLGG",
@@ -29,15 +34,30 @@ def template_for(name, pada_index):
     return t[pada_index % 2] if isinstance(t, list) else t
 
 
+def alternatives(template):
+    return (template,) if isinstance(template, str) else tuple(template)
+
+
+def template_length(name):
+    t = METERS[name]
+    t = t[0] if isinstance(t, list) else t
+    return len(alternatives(t)[0])
+
+
 def matches(pattern, template):
-    """Exact match; if the last syllable is laghu, also try it as guru (pada-final rule)."""
-    def ok(p):
-        return len(p) == len(template) and all(t in ("X", c) for t, c in zip(template, p))
-    return ok(pattern) or (pattern.endswith("L") and ok(pattern[:-1] + "G"))
+    """Exact match with any alternative; if the last syllable is laghu, also try it as guru (pada-final rule)."""
+    def ok(p, tpl):
+        return len(p) == len(tpl) and all(t in ("X", c) for t, c in zip(tpl, p))
+    return any(ok(pattern, t) or (pattern.endswith("L") and ok(pattern[:-1] + "G", t))
+               for t in alternatives(template))
 
 
 def edit_distance(pattern, template):
-    """Levenshtein distance; an X in the template matches anything."""
+    """Levenshtein distance (smallest over the alternatives); an X in the template matches anything."""
+    return min(_edit(pattern, t) for t in alternatives(template))
+
+
+def _edit(pattern, template):
     m, n = len(pattern), len(template)
     d = [[0] * (n + 1) for _ in range(m + 1)]
     for i in range(m + 1):
