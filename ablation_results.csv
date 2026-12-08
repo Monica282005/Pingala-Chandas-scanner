@@ -1,0 +1,15 @@
+﻿part,setting,correct,verses,accuracy
+A,Full model,133,140,0.950
+A,No vipula (odd pada: ya or ja only),108,140,0.771
+A,"No vipula, strict pathya (odd pada: ya only)",108,140,0.771
+A,No pada-final rule (final laghu stays laghu),116,140,0.829
+A,No conjuncts across word boundaries,108,140,0.771
+B,"fuzzy top-1, clean text",140,140,1.000
+C,0 typos per verse (exact),,140,0.950
+C,0 typos per verse (fuzzy top-1),,140,1.000
+C,1 typos per verse (exact),,140,0.509
+C,1 typos per verse (fuzzy top-1),,140,1.000
+C,2 typos per verse (exact),,140,0.253
+C,2 typos per verse (fuzzy top-1),,140,0.924
+C,3 typos per verse (exact),,140,0.163
+C,3 typos per verse (fuzzy top-1),,140,0.829
