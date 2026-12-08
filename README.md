@@ -26,6 +26,9 @@ Rule-based Python tools for Sanskrit prosody (chandas), following Piṅgala's Ch
 | `build_heldout.py` | Builds `heldout_verses.csv` from `data/` with the same rules as `build_dataset.py` |
 | `heldout_verses.csv` | Held-out test: 99 new verses (Gītā 4–5, Meghadūta 1.31–1.60), never used while building the tool |
 | `heldout_error_analysis.csv` | Cause of each held-out failure |
+| `build_stotras.py` | Builds `stotra_verses.csv` from stotras written in one meter (raw texts in `data/`) |
+| `stotra_verses.csv` | 183 real verses in 6 more meters (Śikhariṇī, Vasantatilakā, Bhujaṅgaprayāta, Sragdharā, Upajāti family) |
+| `evaluate_stotras.py` | Evaluates the unchanged tool on `stotra_verses.csv`; writes `stotra_results.csv` |
 | `to_verify.csv` | 8 four-pāda Gītā verses whose meter is not stated in the source; not used in the results |
 
 ## Meters covered
@@ -83,6 +86,21 @@ The code was frozen before these verses were collected.
 
 All 13 failures come from the input text, not the scanner or the meter templates: typos in the Wikisource copy, or the halant-repair rules (written on Meghadūta 1.1–1.30) adding or missing a halant. Without any halant repair, 0 of these 30 Meghadūta verses can be identified. See `heldout_error_analysis.csv`.
 
+### Other meters on real verses (`python build_stotras.py`, then `python evaluate_stotras.py`)
+
+The code was not changed after seeing these verses. Each label is the meter the whole text is written in.
+
+| Meter | Text | Correct |
+|---|---|---|
+| Śikhariṇī | Saundaryalaharī 1–40 | 40 / 40 |
+| Vasantatilakā | Lakṣmīnṛsiṃha Karāvalamba 1–17 | 17 / 17 |
+| Bhujaṅgaprayāta | Subrahmaṇya Bhujaṅgam 1–33; Bhujaṅgaprayātāṣṭaka 1–8 | 31 / 33; 7 / 8 |
+| Sragdharā | Śivāparādhakṣamāpaṇa 1–11 (verses with the refrain) | 10 / 11 |
+| Upajāti family (Indravajrā, Upendravajrā, Upajāti) | Raghuvaṃśa canto 2, 1–74 | 68 / 74 |
+| **Total** | | **173 / 183 (94.5%)** |
+
+The 74 Raghuvaṃśa verses came out as Upajāti 59, Indravajrā 7, Upendravajrā 2 (6 failed). Of the 10 failures, 9 are typos in the online source text (e.g. तथेइति for तथेति, गाङ्गातीरे for गाङ्गतीरे, सुधावर्षिंवंशी for सुधावर्षिवंशी) and 1 is a scanner gap: the vowel ḷ in क्लृप्तं (kḷptam) is read as a k-l conjunct. Raghuvaṃśa gives two pādas per line, so each line was cut after 11 syllables.
+
 ### Comparison with Chandojñānam (`python compare_chandojnanam.py`, needs `pip install chanda`)
 
 Both tools scored by the same rule (the meter must be found on every line), using Chandojñānam's `analyze_line` with default settings:
@@ -111,7 +129,8 @@ The edit-distance fallback names the true meter for 140 / 140 clean verses, and 
 ## Limitations
 
 - IAST input is tested by round trip (Devanagari → IAST → scan gives the same result on all 604 lines, and the same accuracy), not yet on texts originally typed in IAST.
-- Only Anuṣṭubh and Mandākrāntā are tested on real poetry. The other six meters are checked only against their defining lines in the Vṛttaratnākara.
+- Śālinī, Śārdūlavikrīḍita and Mālinī are not yet tested on real verses (only against their definitions). Upendravajrā alone appears in only 2 verses.
+- The vocalic ḷ (as in क्लृप्त, kḷpta) is not handled: the scanner reads it as a l-conjunct.
 - The vipulā rules were added after testing on the same verses, so 95.0% is a development result, not a held-out test result.
 - Only varṇa-vṛtta (syllable-count) meters are supported; mātrā-vṛtta meters are not.
 

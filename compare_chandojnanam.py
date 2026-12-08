@@ -3,6 +3,7 @@
 In Colab, run first in a separate cell:   !pip install chanda
 Needs in the same folder: scansion.py, meters.py, verses.csv, results.csv (from evaluate.py)
 Run:   !python compare_chandojnanam.py
+       held-out set: !python compare_chandojnanam.py heldout_verses.csv heldout_results.csv heldout_comparison.csv
 Output: comparison.csv and a summary printed on screen.
 
 How Chandojnanam is called: analyze_line() on each line, as shown in its README.
@@ -11,6 +12,7 @@ identifies Anushtubh on a 16-syllable line. Longer padas (Mandakranta) are one l
 Both tools are scored the same way: a verse counts only if its meter is found on every line.
 """
 import csv
+import sys
 from collections import Counter
 
 from chanda import analyze_line
@@ -52,8 +54,9 @@ def chandojnanam_check(verse, true):
 
 
 def main():
-    verses = list(csv.DictReader(open("verses.csv", encoding="utf-8-sig")))
-    ours = {r["id"]: r for r in csv.DictReader(open("results.csv", encoding="utf-8-sig"))}
+    vfile, rfile, out = (sys.argv[1:4] + ["verses.csv", "results.csv", "comparison.csv"][len(sys.argv[1:4]):])
+    verses = list(csv.DictReader(open(vfile, encoding="utf-8-sig")))
+    ours = {r["id"]: r for r in csv.DictReader(open(rfile, encoding="utf-8-sig"))}
     ours_key = next(k for k in next(iter(ours.values())).keys() if k.lower().startswith("pred"))
 
     rows = []
@@ -98,11 +101,11 @@ def main():
             print(f"  #{r['id']} {r['source']}: ours {r['ours']}, Chandojnanam lines ok {r['cj_lines_ok']}: "
                   f"{r['cj_names_per_line']}")
 
-    with open("comparison.csv", "w", encoding="utf-8-sig", newline="") as f:
+    with open(out, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
-    print("\nSaved comparison.csv")
+    print("\nSaved", out)
 
 
 if __name__ == "__main__":
