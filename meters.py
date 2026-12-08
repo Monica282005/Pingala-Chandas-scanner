@@ -26,6 +26,11 @@ METERS = {
     "Bhujangaprayata":  "LGGLGGLGGLGG",
     "Mandakranta":      "GGGGLLLLLGGLGGLGG",
     "Shardulavikridita": "GGGLLGLGLLLGGGLGGLG",
+    # Added after the main evaluation (Step 10). Gana formulas: Shikharini ya ma na sa bha la ga,
+    # Malini na na ma ya ya, Sragdhara ma ra bha na ya ya ya. Checked against Chandojnanam's meter table.
+    "Shikharini":       "LGGGGGLLLLLGGLLLG",
+    "Malini":           "LLLLLLGGGLGGLGG",
+    "Sragdhara":        "GGGGLGGLLLLLLGGLGGLGG",
 }
 
 

@@ -4,7 +4,7 @@ Rule-based Python tools for Sanskrit prosody (chandas), following Piṅgala's Ch
 
 1. **Scansion**: split a Devanagari verse into syllables and mark each one laghu (L) or guru (G).
 2. **Piṅgala's procedures**: prastāra, saṅkhyā, naṣṭa and uddiṣṭa, with a check that mātrā patterns follow the Fibonacci numbers and that the Meru-prastāra gives the binomial coefficients.
-3. **Meter identification**: match a scanned verse against 8 varṇa-vṛtta meters, with an edit-distance fallback when nothing matches exactly.
+3. **Meter identification**: match a scanned verse against 11 varṇa-vṛtta meters, with an edit-distance fallback when nothing matches exactly.
 
 ## Files
 
@@ -13,6 +13,8 @@ Rule-based Python tools for Sanskrit prosody (chandas), following Piṅgala's Ch
 | `scansion.py` | `scan(text)` returns the L/G pattern of a Devanagari line |
 | `pingala.py` | `prastara(n)`, `sankhya(n)`, `nasta(n, row)`, `uddista(pattern)`, `matra_patterns(m)`, `patterns_with_k_gurus(n, k)` |
 | `meters.py` | Meter templates and `identify(text)` (one pāda per line) |
+| `iast.py` | IAST ↔ Devanagari conversion; `scan()` accepts IAST automatically. `python iast.py` runs a round-trip test |
+| `verses_iast.csv` | The 140 test verses in IAST |
 | `evaluate.py` | Runs `identify` on `verses.csv` and writes `results.csv` and `confusion_matrix.csv` |
 | `lakshana_check.py` | Checks each template against its gaṇa formula and defining line in the Vṛttaratnākara; writes `lakshana_verses.csv` |
 | `build_dataset.py` | Script used to build `verses.csv` from the raw source texts (the raw texts are not included) |
@@ -28,11 +30,13 @@ Rule-based Python tools for Sanskrit prosody (chandas), following Piṅgala's Ch
 
 ## Meters covered
 
-Anuṣṭubh (with vipulā variants), Indravajrā, Upendravajrā (mixed pādas reported as Upajāti), Śālinī, Vasantatilakā, Bhujaṅgaprayāta, Mandākrāntā, Śārdūlavikrīḍita.
+Anuṣṭubh (with vipulā variants), Indravajrā, Upendravajrā (mixed pādas reported as Upajāti), Śālinī, Vasantatilakā, Bhujaṅgaprayāta, Mandākrāntā, Śārdūlavikrīḍita, and (added later) Śikhariṇī, Mālinī, Sragdharā.
+
+All 10 fixed-pattern templates agree with the meter table in Chandojñānam (`chanda/data/chanda_sama.csv`).
 
 ## How to run
 
-Requires Python 3. No extra packages are needed.
+Requires Python 3. No extra packages are needed. Input can be Devanagari or IAST, e.g. `scan("dharmakṣetre kurukṣetre")` gives `GGGGLGGG`.
 
 ```
 python scansion.py
@@ -106,7 +110,7 @@ The edit-distance fallback names the true meter for 140 / 140 clean verses, and 
 
 ## Limitations
 
-- Input must be Devanagari. IAST input, candrabindu and avagraha are not fully handled.
+- IAST input is tested by round trip (Devanagari → IAST → scan gives the same result on all 604 lines, and the same accuracy), not yet on texts originally typed in IAST.
 - Only Anuṣṭubh and Mandākrāntā are tested on real poetry. The other six meters are checked only against their defining lines in the Vṛttaratnākara.
 - The vipulā rules were added after testing on the same verses, so 95.0% is a development result, not a held-out test result.
 - Only varṇa-vṛtta (syllable-count) meters are supported; mātrā-vṛtta meters are not.

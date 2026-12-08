@@ -45,7 +45,10 @@ def tokenize(text):
 
 
 def scan(text):
-    """Return a string of L/G, one letter per syllable."""
+    """Return a string of L/G, one letter per syllable. Accepts Devanagari or IAST."""
+    from iast import is_iast, to_devanagari
+    if is_iast(text):
+        text = to_devanagari(text)
     toks = tokenize(text)
     v_idx = [k for k, t in enumerate(toks) if t[0] == "V"]
     out = []
