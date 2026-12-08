@@ -1,0 +1,14 @@
+﻿verse,failure,"probable cause (checked by eye, not against a printed edition)",type
+Meghaduta 1.31,pada 2: 16 syllables,"Repair rule added a wrong halant: उपसर् (real word उपसर, 'approach')",repair rule
+Meghaduta 1.32,pada 4: 16 syllables,Repair rule added a wrong halant: प्रियतम् इव (real form प्रियतम इव),repair rule
+Meghaduta 1.35,padas 2-4,"Source typos: शिख्जिभिर् (शिखिभिर्), अधवखेदं (अध्वखेदं), पश्यंल ललित",source typo
+Meghaduta 1.36,pada 2: 16 syllables,Repair rule added a wrong halant: धाम् (real word धाम),repair rule
+Meghaduta 1.37,pada 1: 2 edits,Repair rule added a wrong halant: जलधर् (vocative जलधर); also अन्यस्मिञ without halant in source,repair rule + source
+Meghaduta 1.39,padas 1 and 3,Source typo मण्डलेनाभ्लीनः (missing syllable); repair rule added a wrong halant: हर् (real word हर),source typo + repair rule
+Meghaduta 1.40,pada 1: 1 edit,Source typo: रमाणवसतिं (रमणवसतिं),source typo
+Meghaduta 1.41,pada 4: 1 edit,Source typo: अभ्युपतार्थ (अभ्युपेतार्थ),source typo
+Meghaduta 1.43,pada 4,Source typo: चटुलशफोरो (चटुलशफरो),source typo
+Meghaduta 1.44,pada 1: 16 syllables,Source text garbled: प्राप्त्वाईरशाखं,source typo
+Meghaduta 1.54,pada 2: 18 syllables,Missing halant not repaired: तिर्यग अम्भः (ग not covered by the repair rules),repair rule gap
+Meghaduta 1.55,pada 3: 2 edits,Source reading विनयेन where विनयने is expected (to be checked against an edition),source typo
+Meghaduta 1.60,pada 3: 18 syllables,Missing halant not repaired: तिर्यग आयाम (ग not covered by the repair rules),repair rule gap
